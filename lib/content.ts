@@ -257,7 +257,14 @@ export const WHY_US = [
   { title: "Terpercaya", text: "Tim berpengalaman & support 24/7." },
 ] as const;
 
-export type Logo = { name: string; src: string; width: number; height: number };
+export type Logo = {
+  name: string;
+  src: string;
+  width: number;
+  height: number;
+  blend?: "multiply";
+  framed?: boolean;
+};
 
 export const CLIENTS: Logo[] = [
   { name: "Haus!", src: "/images/clients/haus.png", width: 157, height: 252 },
@@ -265,6 +272,8 @@ export const CLIENTS: Logo[] = [
   { name: "PT Andrea Berkat Abadi", src: "/images/clients/andrea-berkat-abadi.png", width: 199, height: 160 },
   { name: "Woodland Park Residence", src: "/images/clients/woodland-park.png", width: 554, height: 180 },
   { name: "Springwood Residence", src: "/images/clients/springwood.png", width: 304, height: 297 },
+  { name: "Iyuno", src: "/images/clients/iyuno.jpeg", width: 1200, height: 630, blend: "multiply" },
+  { name: "Mecca Fried Chicken", src: "/images/clients/mecca.jpeg", width: 321, height: 252, framed: true },
 ];
 
 const partner = (name: string, file: string, width: number, height: number): Logo => ({

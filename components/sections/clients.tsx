@@ -2,9 +2,22 @@ import Image from "next/image";
 import { CLIENTS, PARTNER_GROUPS, type Logo } from "@/lib/content";
 
 function LogoTile({ logo, className }: { logo: Logo; className: string }) {
+  const imageClassName = [
+    logo.blend === "multiply" ? "logo-blend-multiply" : "",
+    logo.framed ? "logo-framed" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   return (
     <li className={className}>
-      <Image src={logo.src} alt={logo.name} width={logo.width} height={logo.height} />
+      <Image
+        src={logo.src}
+        alt={logo.name}
+        width={logo.width}
+        height={logo.height}
+        className={imageClassName || undefined}
+      />
     </li>
   );
 }

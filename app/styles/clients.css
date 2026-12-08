@@ -26,9 +26,17 @@
     object-fit: contain;
   }
 
+  .logo-tile img.logo-blend-multiply {
+    mix-blend-mode: multiply;
+  }
+
+  .logo-tile img.logo-framed {
+    border-radius: 6px;
+  }
+
   .client-grid {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
   }
 
